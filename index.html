@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-soft">
+
+  <main class="layout login-layout">
+
+    <!-- LEFT ILLUSTRATION -->
+    <aside class="left-illustration">
+      <img src="img/login-illustration.png" alt="illustration" class="illustration-img">
+    </aside>
+
+    <!-- RIGHT FORM -->
+    <section class="right-form">
+      <h1 class="title">Welcome Back!</h1>
+
+      <form id="loginForm" class="card form-card" onsubmit="return false;">
+        <div class="field">
+          <label class="label">Email Address</label>
+          <div class="input-wrap">
+            <svg class="icon-input" viewBox="0 0 24 24" aria-hidden><path d="M3 7h18v10H3z" fill="none"/></svg>
+            <input id="email" type="email" placeholder="you@example.com" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label">Password</label>
+          <div class="input-wrap">
+            <svg class="icon-input" viewBox="0 0 24 24" aria-hidden><path d="M12 2a4 4 0 0 0-4 4v2H6v10h12V8h-2V6a4 4 0 0 0-4-4z" fill="none"/></svg>
+            <input id="password" type="password" placeholder="Masukkan NIM">
+          </div>
+        </div>
+
+        <div class="helper-row">
+          <a class="muted-link" href="#">Forgot Password?</a>
+        </div>
+
+        <!-- error message area (styled like pdf) -->
+        <div id="loginError" class="error-msg" aria-live="polite" style="display:none;"></div>
+
+        <button id="loginBtn" class="btn-outline full">Login</button>
+
+        <div class="or">Or</div>
+
+        <div class="socials">
+          <button class="btn-social"><svg viewBox="0 0 24 24" class="s-svg" aria-hidden><circle cx="12" cy="12" r="10"/></svg> Google</button>
+          <button class="btn-social"><svg viewBox="0 0 24 24" class="s-svg" aria-hidden><rect x="4" y="4" width="16" height="16"/></svg> Facebook</button>
+        </div>
+
+        <p class="signup">Don't have an account? <a class="accent" href="#">Sign Up</a></p>
+      </form>
+    </section>
+
+  </main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

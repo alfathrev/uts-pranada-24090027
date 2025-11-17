@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="layout app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <button class="side-btn" id="btnHome2">
+      <svg viewBox="0 0 24 24" class="side-icon">
+        <path d="M3 11.5L12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V11.5z"
+              fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </button>
+
+    <button class="side-btn active" id="btnProducts2">
+      <svg viewBox="0 0 24 24" class="side-icon">
+        <rect x="3" y="3" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <rect x="15" y="3" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <rect x="3" y="15" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <rect x="15" y="15" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </button>
+
+    <button class="side-btn">
+      <svg viewBox="0 0 24 24" class="side-icon">
+        <circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </button>
+
+    <button class="side-btn">
+      <svg viewBox="0 0 24 24" class="side-icon">
+        <path d="M4 19h16M8 14v5M12 10v9M16 6v13"
+              fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </button>
+
+    <button class="side-btn">
+      <svg viewBox="0 0 24 24" class="side-icon">
+        <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"
+              fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </button>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <h2 class="page-title">List Data Product</h2>
+
+    <section class="product-table card">
+      <table id="productsTable" class="table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
